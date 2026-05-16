@@ -1,6 +1,5 @@
 # Reports (generated, don't commit)
-reports/*.jtl
-reports/html-report/
+reports/
 
 # JMeter log
 jmeter.log

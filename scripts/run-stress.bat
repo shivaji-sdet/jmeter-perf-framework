@@ -5,7 +5,7 @@ echo   Users: 200 | Duration: 15 min
 echo ============================================
 
 set JMETER_HOME=D:\Performance\apache-jmeter-5.6.3
-set FRAMEWORK_HOME=D:\jmeter-perf-framework
+set FRAMEWORK_HOME=D:\Performance Testing Framework\jmeter-perf-framework
 set TIMESTAMP=%date:~-4%%date:~4,2%%date:~7,2%_%time:~0,2%%time:~3,2%
 set TIMESTAMP=%TIMESTAMP: =0%
 set REPORT_DIR=%FRAMEWORK_HOME%\reports\stress-%TIMESTAMP%
