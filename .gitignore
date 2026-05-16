@@ -1,0 +1,14 @@
+# Reports (generated, don't commit)
+reports/*.jtl
+reports/html-report/
+
+# JMeter log
+jmeter.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
